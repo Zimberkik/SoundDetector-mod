@@ -1,0 +1,16 @@
+[
+{
+  "modid": "sounddetector",
+  "name": "Sound Detector",
+  "description": "Logs all played sounds to sounds_log.txt",
+  "version": "1.0",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Kent"],
+  "credits": "",
+  "logoFile": "sounddetector.png",
+  "screenshots": [],
+  "parent": ""
+}
+]
